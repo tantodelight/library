@@ -2,7 +2,7 @@
 
 A browser-based library app for tracking books you own. Built with vanilla JavaScript, HTML, and CSS as part of The Odin Project curriculum, it explores DOM manipulation, application state, and form validation.
 
-**View live:** https://tantodelight.github.io/webdev-playground/Library/
+**View live:** https://tantodelight.github.io/library/
 
 ## Preview
 
